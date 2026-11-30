@@ -140,6 +140,7 @@ There are three distinct flavors of generative UI:
 ## Apps
 These are apps/websites/demonstrations whose main feature or value proposition revolves around generative UI.
 - [Monogram](https://www.monogram.ai/) - A general purpose AI app that focuses on visual interfaces.
+- [Kite](https://kite.new) - A design canvas where AI agents (Claude, Cursor, Codex) generate editable UI layers over a hosted MCP server, alongside human editors in the same file.
 - [Posthog AI](https://posthog.com/ai) - Posthog's AI chat can generate dynamic interfaces
 - 
 
