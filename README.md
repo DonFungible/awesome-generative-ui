@@ -43,6 +43,7 @@ There are three distinct flavors of generative UI:
 - [json-render](https://github.com/vercel-labs/json-render) - A generative UI framework that enables UIs to be described as structured JSON rather than frontend code. Developed by Vercel.
 - [MCP-UI](https://github.com/MCP-UI-Org/mcp-ui) - An SDK that implements the MCP Apps standard for UI over MCP.
 - [OpenUI](https://github.com/thesysdev/openui) - An open standard for generative UI built on OpenUI Lang, a streaming-first language with runtimes for React, Vue, Svelte, and Angular. Developed by Thesys.
+- [SayShape](https://github.com/premmannava/sayshape) - An open-source generative UI library: a line-based UI language that models write and a zero-dependency canvas engine that renders it as the model streams, for chat apps through MCP Apps or for your own app.
 - [Tambo](https://github.com/tambo-ai/tambo) - A generative UI SDK for React.
 - [Thesys](https://www.thesys.dev/) - A generative UI API for AI-native applications.
 - [Vendo](https://github.com/runvendo/vendo) - An SDK to enable user-driven customization of webapps.
